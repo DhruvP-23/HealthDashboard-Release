@@ -1,0 +1,51 @@
+# Anovy Privacy Policy
+
+Last updated: December 19, 2026
+
+Anovy shows your Apple Health data on your Mac. We don't collect it, and we have no server that could.
+
+## What Anovy reads
+
+With your permission, the iPhone app reads data from Apple Health, such as steps, sleep, heart rate,
+workout, nutrition and body measurements. You choose which types in the Health permission screen and
+can change that any time in the Health app. Anovy never writes to Apple Health.
+
+## Where it goes
+
+- **From your iPhone to your Mac.** Daily and hourly summaries and sleep times are sent directly to
+  the Mac you paired, over your local network, through an encrypted connection.
+- **Nowhere else.** Your health data is never sent to us or to anyone else, isn't stored in iCloud by
+  Anovy, and isn't used for advertising, marketing or data mining.
+
+A copy is kept on your iPhone, to know what still has to be sent, and on your Mac, to show it. Both
+copies are marked to be left out of device backups. Reports you export go where you save or share them.
+
+## What else Anovy uses
+
+- **Camera:** only to scan the pairing code. Nothing is recorded.
+- **Local network:** only to find and connect to your Mac.
+- **Your name:** the Mac app shows the name of your Mac account. It stays on the Mac.
+- **Updates:** the Mac app checks GitHub for new versions. GitHub sees your IP address, as with any
+  download, under [its own privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+
+Anovy has no accounts, analytics, ads or tracking. If that changes, this policy will change first.
+
+## Deleting your data
+
+- **On your Mac:** Settings › Unpair iPhone › Unpair and Delete Data.
+- **On your iPhone:** delete the app.
+
+Neither touches the data in Apple Health.
+
+## Children
+
+Anovy isn't directed at children under 13.
+
+## Not medical advice
+
+Anovy shows trends in data you already have. It doesn't diagnose or treat anything.
+
+## Questions
+
+Open an issue at <https://github.com/DhruvP-23/HealthDashboard-Release/issues>. Issues are public, so
+please don't include health information.
