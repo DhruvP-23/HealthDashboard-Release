@@ -1,8 +1,8 @@
 # Anovy Privacy Policy
 
-Last updated: December 19, 2026
+Last updated: December 20, 2026
 
-Anovy shows your Apple Health data on your Mac. We don't collect it, and we have no server that could.
+Anovy shows your Apple Health data on your Mac. We don't collect it. It never reaches a server of ours.
 
 ## What Anovy reads
 
@@ -31,6 +31,19 @@ copies are marked to be left out of device backups. Reports you export go where 
 - **Updates:** the Mac app checks GitHub for new versions. GitHub sees your IP address, as with any
   download, under [its own privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
+## If you write to us
+
+- **Feedback:** if you use Send Feedback in Anovy, we get what you typed, your email address if you gave
+  one, whether you use the Mac or the iPhone app, and your Anovy and system versions. Health data is
+  never attached, so please leave it out of the message too.
+- **The iPhone waitlist:** if you sign up on anovy.ai, we get your email address. We use it once, to tell
+  you the iPhone app is out.
+
+Both pass through our website, hosted by Cloudflare, and a service called
+[FormSubmit](https://formsubmit.co), which emails them to us at Gmail. FormSubmit says it keeps a copy
+for 30 days. We don't share them with anyone else or use them for advertising. To have yours deleted,
+email <anovyapp@gmail.com>.
+
 Anovy has no accounts, analytics, ads or tracking. If that changes, this policy will change first.
 
 ## Deleting your data
@@ -50,5 +63,6 @@ Anovy shows trends in data you already have. It doesn't diagnose or treat anythi
 
 ## Questions
 
-Open an issue at <https://github.com/DhruvP-23/HealthDashboard-Release/issues>. Issues are public, so
-please don't include health information.
+Email <anovyapp@gmail.com>, or open an issue at
+<https://github.com/DhruvP-23/HealthDashboard-Release/issues>. Issues are public, so please don't
+include health information.
