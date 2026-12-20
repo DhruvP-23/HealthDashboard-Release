@@ -13,7 +13,8 @@ can change that any time in the Health app. Anovy never writes to Apple Health.
 ## Where it goes
 
 - **From your iPhone to your Mac.** Daily and hourly summaries and sleep times are sent directly to
-  the Mac you paired, over your local network, through an encrypted connection.
+  the Mac you paired, over your local network or a wireless link between the two devices. The
+  connection is always encrypted.
 - **Nowhere else.** Your health data is never sent to us or to anyone else, isn't stored in iCloud by
   Anovy, and isn't used for advertising, marketing or data mining.
 
