@@ -25,8 +25,8 @@ copies are marked to be left out of device backups. Reports you export go where 
 
 - **Camera:** only to scan the pairing code. Nothing is recorded.
 - **Local network:** only to find and connect to your Mac.
-- **Bluetooth:** only for the Sync button on your Mac, to ask Anovy on your iPhone to sync. No health
-  data is sent over Bluetooth. Anovy asks for this the first time you use the button.
+- **Bluetooth:** only so your Mac can ask Anovy on your iPhone to sync, regularly and when you press
+  Sync. No health data is sent over Bluetooth.
 - **Your name:** the Mac app shows the name of your Mac account. It stays on the Mac.
 - **Updates:** the Mac app checks GitHub for new versions. GitHub sees your IP address, as with any
   download, under [its own privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
