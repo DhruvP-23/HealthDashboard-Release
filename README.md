@@ -1,4 +1,6 @@
-# Anovy for Mac
+<img src="images/icon.png" width="96" alt="">
+
+# Anovy Health for Mac
 
 Your Apple Health data, on your Mac. It goes straight from your iPhone to your Mac, with no account and
 no cloud.
@@ -16,8 +18,8 @@ colors, fonts and line styles.
 ## Install
 
 1. [Download Anovy](https://github.com/DhruvP-23/HealthDashboard-Release/releases/latest/download/Anovy.dmg).
-2. Open the file and drag Anovy to Applications.
-3. Open Anovy and look around with sample data.
+2. Open the file and drag Anovy Health to Applications.
+3. Open Anovy Health and look around with sample data.
 4. Once you have the iPhone app, choose **Pair iPhone** and scan the code with it to see your own data.
 
 Needs macOS 14.6 or later. The iPhone app will need iOS 18 or later. Anovy for Mac keeps itself up to date.
