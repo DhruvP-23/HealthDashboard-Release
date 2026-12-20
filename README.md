@@ -15,8 +15,8 @@ colors, fonts and line styles.
 
 ## Install
 
-1. [Download the latest version](https://github.com/DhruvP-23/HealthDashboard-Release/releases/latest) (the file named `Anovy-….zip`).
-2. Unzip it and move Anovy to your Applications folder.
+1. [Download Anovy](https://github.com/DhruvP-23/HealthDashboard-Release/releases/latest/download/Anovy.dmg).
+2. Open the file and drag Anovy to Applications.
 3. Open Anovy and look around with sample data.
 4. Once you have the iPhone app, choose **Pair iPhone** and scan the code with it to see your own data.
 
