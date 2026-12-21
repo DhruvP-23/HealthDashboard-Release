@@ -45,6 +45,11 @@ Both pass through our website, hosted by Cloudflare, and a service called
 for 30 days. We don't share them with anyone else or use them for advertising. To have yours deleted,
 email <anovyapp@gmail.com>.
 
+## Visits to anovy.ai
+
+We use Cloudflare Web Analytics to count visits: which page, which site brought you there, your country,
+and your type of device and browser. It doesn't use cookies, and we can't see who you are.
+
 ## Downloads from anovy.ai
 
 When you press Download on anovy.ai, we note the time, your country and region, which of our pages you
