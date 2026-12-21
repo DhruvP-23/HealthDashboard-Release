@@ -1,6 +1,6 @@
 # Anovy Privacy Policy
 
-Last updated: December 20, 2026
+Last updated: December 21, 2026
 
 Anovy shows your Apple Health data on your Mac. We don't collect it. It never reaches a server of ours.
 
@@ -45,7 +45,15 @@ Both pass through our website, hosted by Cloudflare, and a service called
 for 30 days. We don't share them with anyone else or use them for advertising. To have yours deleted,
 email <anovyapp@gmail.com>.
 
-Anovy has no accounts, analytics, ads or tracking. If that changes, this policy will change first.
+## Downloads from anovy.ai
+
+When you press Download on anovy.ai, we note the time, your country and region, which of our pages you
+were on, and which site or link brought you there. We don't note your IP address or anything else that
+says who you are, and there are no cookies. We use this to see how many people download Anovy and how
+they found it. The notes are stored with Cloudflare, which hosts the site.
+
+The Anovy apps have no accounts, analytics, ads or tracking. If that changes, this policy will change
+first.
 
 ## Deleting your data
 
