@@ -13,8 +13,8 @@ can change that any time in the Health app. Anovy never writes to Apple Health.
 ## Where it goes
 
 - **From your iPhone to your Mac.** Daily and hourly summaries and sleep times are sent directly to
-  the Mac you paired, over your local network or a wireless link between the two devices. The
-  connection is always encrypted.
+  the Mac you paired, over Bluetooth, your local network or a wireless link between the two devices.
+  The connection is always encrypted with a key that only your iPhone and your Mac have.
 - **Nowhere else.** Your health data is never sent to us or to anyone else, isn't stored in iCloud by
   Anovy, and isn't used for advertising, marketing or data mining.
 
@@ -25,8 +25,9 @@ copies are marked to be left out of device backups. Reports you export go where 
 
 - **Camera:** only to scan the pairing code. Nothing is recorded.
 - **Local network:** only to find and connect to your Mac.
-- **Bluetooth:** only so your Mac can ask Anovy on your iPhone to sync, regularly and when you press
-  Sync. No health data is sent over Bluetooth.
+- **Bluetooth:** so your Mac can ask Anovy on your iPhone to sync, regularly and when you press
+  Sync, and to send your data to your Mac, encrypted, when the network doesn't let the two reach
+  each other.
 - **Your name:** the Mac app shows the name of your Mac account. It stays on the Mac.
 - **Updates:** the Mac app checks GitHub for new versions. GitHub sees your IP address, as with any
   download, under [its own privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
