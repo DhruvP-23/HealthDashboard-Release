@@ -1,6 +1,6 @@
 # Anovy Privacy Policy
 
-Last updated: December 21, 2026
+Last updated: December 22, 2026
 
 Anovy shows your Apple Health data on your Mac. We don't collect it. It never reaches a server of ours.
 
@@ -29,16 +29,20 @@ copies are marked to be left out of device backups. Reports you export go where 
   Sync, and to send your data to your Mac, encrypted, when the network doesn't let the two reach
   each other.
 - **Your name:** the Mac app shows the name of your Mac account. It stays on the Mac.
-- **Updates:** the Mac app checks GitHub for new versions. GitHub sees your IP address, as with any
-  download, under [its own privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+- **Updates:** the Mac app checks for new versions about once a day, through anovy.ai and then GitHub.
+  We note the time, the country and the Anovy version, to see how many Macs use Anovy. We don't note
+  your IP address or anything that says who you are. GitHub sees your IP address, as with any download,
+  under [its own privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## If you write to us
 
 - **Feedback:** if you use Send Feedback in Anovy, we get what you typed, your email address if you gave
   one, whether you use the Mac or the iPhone app, and your Anovy and system versions. Health data is
   never attached, so please leave it out of the message too.
-- **The iPhone waitlist:** if you sign up on anovy.ai, we get your email address. We use it once, to tell
-  you the iPhone app is out.
+- **The iPhone beta:** if you sign up on anovy.ai, we get your email address, and your name if you give
+  it. We only use them to write to you about the beta. The beta itself comes from Apple's TestFlight,
+  which shares crash reports and usage, such as how often you open the app, with us under
+  [Apple's terms](https://www.apple.com/legal/privacy/data/en/test-flight/).
 
 Both pass through our website, hosted by Cloudflare, and a service called
 [FormSubmit](https://formsubmit.co), which emails them to us at Gmail. FormSubmit says it keeps a copy
@@ -57,8 +61,8 @@ were on, and which site or link brought you there. We don't note your IP address
 says who you are, and there are no cookies. We use this to see how many people download Anovy and how
 they found it. The notes are stored with Cloudflare, which hosts the site.
 
-The Anovy apps have no accounts, analytics, ads or tracking. If that changes, this policy will change
-first.
+The Anovy apps have no accounts, ads or tracking. Apart from the update checks above, they don't report
+how you use them. If that changes, this policy will change first.
 
 ## Deleting your data
 
