@@ -1,6 +1,6 @@
 # Anovy Privacy Policy
 
-Last updated: December 22, 2026
+Last updated: December 23, 2026
 
 Anovy shows your Apple Health data on your Mac. We don't collect it. It never reaches a server of ours.
 
@@ -39,12 +39,13 @@ copies are marked to be left out of device backups. Reports you export go where 
 - **Feedback:** if you use Send Feedback in Anovy, we get what you typed, your email address if you gave
   one, whether you use the Mac or the iPhone app, and your Anovy and system versions. Health data is
   never attached, so please leave it out of the message too.
-- **The iPhone beta:** if you sign up on anovy.ai, we get your email address, and your name if you give
-  it. We only use them to write to you about the beta. The beta itself comes from Apple's TestFlight,
-  which shares crash reports and usage, such as how often you open the app, with us under
-  [Apple's terms](https://www.apple.com/legal/privacy/data/en/test-flight/).
+- **The iPhone beta:** it comes from Apple's TestFlight, which shares crash reports and usage, such as
+  how often you open the app, with us under
+  [Apple's terms](https://www.apple.com/legal/privacy/data/en/test-flight/). You don't sign up with us.
+  Until December 23, 2026 you did, so if you gave us your email address back then, we still have it, and
+  your name if you gave that too. We only use them to write to you about the beta.
 
-Both pass through our website, hosted by Cloudflare, and a service called
+Feedback and those signups pass through our website, hosted by Cloudflare, and a service called
 [FormSubmit](https://formsubmit.co), which emails them to us at Gmail. FormSubmit says it keeps a copy
 for 30 days. We don't share them with anyone else or use them for advertising. To have yours deleted,
 email <anovyapp@gmail.com>.
