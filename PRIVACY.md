@@ -2,7 +2,8 @@
 
 Last updated: December 23, 2026
 
-Anovy shows your Apple Health data on your Mac. We don't collect it. It never reaches a server of ours.
+Anovy shows your Apple Health data, and the habits and workouts you log in it, on your iPhone and your
+Mac. We don't collect any of it. It never reaches a server of ours.
 
 ## What Anovy reads
 
@@ -10,16 +11,24 @@ With your permission, the iPhone app reads data from Apple Health, such as steps
 workout, nutrition and body measurements. You choose which types in the Health permission screen and
 can change that any time in the Health app. Anovy never writes to Apple Health.
 
+It also keeps what you log in the iPhone app yourself: your habits and when you did them, and your
+workouts, routines and exercises.
+
 ## Where it goes
 
-- **From your iPhone to your Mac.** Daily and hourly summaries and sleep times are sent directly to
-  the Mac you paired, over Bluetooth, your local network or a wireless link between the two devices.
+- **From your iPhone to your Mac.** Daily and hourly summaries, sleep times, and your habits and
+  workouts in full are sent directly to the Mac you paired, over Bluetooth, your local network or a wireless link between the two devices.
   The connection is always encrypted with a key that only your iPhone and your Mac have.
-- **Nowhere else.** Your health data is never sent to us or to anyone else, isn't stored in iCloud by
+- **From your Mac to your iPhone.** Habits you tick on your Mac, and habits, workouts and
+  routines you add, change or delete there, over the same encrypted connection.
+- **Nowhere else.** Your data is never sent to us or to anyone else, isn't stored in iCloud by
   Anovy, and isn't used for advertising, marketing or data mining.
 
-A copy is kept on your iPhone, to know what still has to be sent, and on your Mac, to show it. Both
-copies are marked to be left out of device backups. Reports you export go where you save or share them.
+A copy is kept on your iPhone and on your Mac, to show it. The data from Apple Health is marked to be
+left out of device backups. The habits and workouts you log on your iPhone exist nowhere else, so they
+are part of your iPhone's backups if you make those, with iCloud or on a computer. Widgets show what you
+choose on your Home Screen, Lock Screen or desktop, where others may see it. Reports you export go where
+you save or share them.
 
 ## What else Anovy uses
 
@@ -28,6 +37,8 @@ copies are marked to be left out of device backups. Reports you export go where 
 - **Bluetooth:** so your Mac can ask Anovy on your iPhone to sync, regularly and when you press
   Sync, and to send your data to your Mac, encrypted, when the network doesn't let the two reach
   each other.
+- **Notifications:** only if you turn on a habit's reminder or use the rest timer. They're set on your
+  iPhone and don't pass through a server.
 - **Your name:** the Mac app shows the name of your Mac account. It stays on the Mac.
 - **Updates:** the Mac app checks for new versions about once a day, through anovy.ai and then GitHub.
   We note the time, the country and the Anovy version, to see how many Macs use Anovy. We don't note
@@ -68,7 +79,8 @@ how you use them. If that changes, this policy will change first.
 ## Deleting your data
 
 - **On your Mac:** Settings › Unpair iPhone › Unpair and Delete Data.
-- **On your iPhone:** delete the app.
+- **On your iPhone:** delete a habit or workout in Anovy, or delete the app. Your habits and workouts go
+  with it, apart from what's in your iPhone's backups.
 
 Neither touches the data in Apple Health.
 
