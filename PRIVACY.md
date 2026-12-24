@@ -1,6 +1,6 @@
 # Anovy Privacy Policy
 
-Last updated: December 23, 2026
+Last updated: December 24, 2026
 
 Anovy shows your Apple Health data, and the habits and workouts you log in it, on your iPhone and your
 Mac. We don't collect any of it. It never reaches a server of ours.
@@ -16,11 +16,11 @@ workouts, routines and exercises.
 
 ## Where it goes
 
-- **From your iPhone to your Mac.** Daily and hourly summaries, sleep times, and your habits and
-  workouts in full are sent directly to the Mac you paired, over Bluetooth, your local network or a wireless link between the two devices.
+- **From your iPhone to your Mac.** Daily and hourly summaries, sleep times, your habits and
+  workouts in full, and your blocks are sent directly to the Mac you paired, over Bluetooth, your local network or a wireless link between the two devices.
   The connection is always encrypted with a key that only your iPhone and your Mac have.
-- **From your Mac to your iPhone.** Habits you tick on your Mac, and habits, workouts and
-  routines you add, change or delete there, over the same encrypted connection.
+- **From your Mac to your iPhone.** Habits you tick on your Mac, and habits, workouts,
+  routines and blocks you add, change or delete there, over the same encrypted connection.
 - **Nowhere else.** Your data is never sent to us or to anyone else, isn't stored in iCloud by
   Anovy, and isn't used for advertising, marketing or data mining.
 
@@ -37,6 +37,16 @@ you save or share them.
 - **Bluetooth:** so your Mac can ask Anovy on your iPhone to sync, regularly and when you press
   Sync, and to send your data to your Mac, encrypted, when the network doesn't let the two reach
   each other.
+- **Screen Time:** only if you use Blocks in the iPhone app. You pick apps in Apple's own list, and Anovy
+  gets a code for each that doesn't say which one it is. Those codes and your screen time stay on your
+  iPhone. The rest of a block goes to your Mac: its name, goal and hours, the websites you chose in Anovy,
+  and how many apps you picked. None of it is sent to us or to anyone else.
+- **Your browsers and apps on the Mac:** only if you use Blocks in the Mac app. While a block is on, Anovy
+  checks which app is in front, and the address of the page in front in each browser you allow it to
+  control. macOS asks you for each browser. If the page is on a site you blocked, Anovy shows its own page
+  instead and remembers the address, to bring you back, until you quit Anovy. None of this is
+  saved, and it never leaves your Mac. The blocks themselves, with the names of the Mac apps in them, are
+  saved on your Mac and your iPhone.
 - **Notifications:** only if you turn on a habit's reminder or use the rest timer. They're set on your
   iPhone and don't pass through a server.
 - **Your name:** the Mac app shows the name of your Mac account. It stays on the Mac.
