@@ -74,14 +74,16 @@ Feedback and those signups pass through our website, hosted by Cloudflare, and a
 for 30 days. We don't share them with anyone else or use them for advertising. To have yours deleted,
 email <anovyapp@gmail.com>.
 
-## Visits to anovy.ai
+## Visits to anovy.app
+
+Our website is anovy.app. Its older address, anovy.ai, leads there, and the same applies to it.
 
 We use Cloudflare Web Analytics to count visits: which page, which site brought you there, your country,
 and your type of device and browser. It doesn't use cookies, and we can't see who you are.
 
-## Downloads from anovy.ai
+## Downloads from anovy.app
 
-When you press Download on anovy.ai, we note the time, your country and region, which of our pages you
+When you press Download on anovy.app, we note the time, your country and region, which of our pages you
 were on, and which site or link brought you there. We don't note your IP address or anything else that
 says who you are, and there are no cookies. We use this to see how many people download Anovy and how
 they found it. The notes are stored with Cloudflare, which hosts the site.
