@@ -14,6 +14,9 @@ can change that any time in the Health app. Anovy never writes to Apple Health.
 It also keeps what you log in the iPhone app yourself: your habits and when you did them, and your
 workouts, routines and exercises.
 
+If you import workouts from another app, such as Hevy or Strong, Anovy reads the file you choose on your
+iPhone and keeps the workouts like the ones you log yourself. The file isn't uploaded anywhere.
+
 ## Where it goes
 
 - **From your iPhone to your Mac.** Daily and hourly summaries, sleep times, your habits and
