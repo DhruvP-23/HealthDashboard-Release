@@ -1,6 +1,6 @@
 # Anovy Privacy Policy
 
-Last updated: December 24, 2026
+Last updated: December 27, 2026
 
 Anovy shows your Apple Health data, and the habits and workouts you log in it, on your iPhone and your
 Mac. We don't collect any of it. It never reaches a server of ours.
@@ -9,13 +9,22 @@ Mac. We don't collect any of it. It never reaches a server of ours.
 
 With your permission, the iPhone app reads data from Apple Health, such as steps, sleep, heart rate,
 workout, nutrition and body measurements. You choose which types in the Health permission screen and
-can change that any time in the Health app. Anovy never writes to Apple Health.
+can change that any time in the Health app.
 
 It also keeps what you log in the iPhone app yourself: your habits and when you did them, and your
 workouts, routines and exercises.
 
 If you import workouts from another app, such as Hevy or Strong, Anovy reads the file you choose on your
 iPhone and keeps the workouts like the ones you log yourself. The file isn't uploaded anywhere.
+
+If you use Anovy for a workout on your Apple Watch, it reads your heart rate and the energy you burn while it
+runs.
+
+## What Anovy adds to Apple Health
+
+Only the workouts you record on your Apple Watch, with their times, and the heart rate and energy your Watch
+measured. It asks before the first one, and you can turn it off in Settings › Use Apple Watch or in the Health
+app. Anovy adds nothing else, and never changes or deletes what's already there.
 
 ## Where it goes
 
@@ -24,13 +33,18 @@ iPhone and keeps the workouts like the ones you log yourself. The file isn't upl
   The connection is always encrypted with a key that only your iPhone and your Mac have.
 - **From your Mac to your iPhone.** Habits you tick on your Mac, and habits, workouts,
   routines and blocks you add, change or delete there, over the same encrypted connection.
+- **From your iPhone to your Apple Watch, and back.** If you use Anovy on your Apple Watch, it gets your
+  habits and what the cards on your watch face show, such as your steps, sleep or lifts. Habits you tick
+  on the Watch go back to your iPhone. During a workout, it gets that workout and how you have Lifts set up.
+  The sets you log on the Watch go back, and so does your heart rate while the workout is open on your
+  iPhone, which shows it and doesn't keep it. Apple's own connection between the two carries it, encrypted.
 - **Nowhere else.** Your data is never sent to us or to anyone else, isn't stored in iCloud by
   Anovy, and isn't used for advertising, marketing or data mining.
 
-A copy is kept on your iPhone and on your Mac, to show it. The data from Apple Health is marked to be
-left out of device backups. The habits and workouts you log on your iPhone exist nowhere else, so they
+A copy is kept on your iPhone, your Mac and your Apple Watch, to show it. The data from Apple Health is marked to be
+left out of device backups. The habits, workouts and goals you enter on your iPhone exist nowhere else, so they
 are part of your iPhone's backups if you make those, with iCloud or on a computer. Widgets show what you
-choose on your Home Screen, Lock Screen or desktop, where others may see it. Reports you export go where
+choose on your Home Screen, Lock Screen, desktop or watch face, where others may see it. Reports you export go where
 you save or share them.
 
 ## What else Anovy uses
@@ -40,9 +54,11 @@ you save or share them.
 - **Bluetooth:** so your Mac can ask Anovy on your iPhone to sync, regularly and when you press
   Sync, and to send your data to your Mac, encrypted, when the network doesn't let the two reach
   each other.
-- **Screen Time:** only if you use Blocks in the iPhone app. You pick apps in Apple's own list, and Anovy
-  gets a code for each that doesn't say which one it is. Those codes and your screen time stay on your
-  iPhone. The rest of a block goes to your Mac: its name, goal and hours, the websites you chose in Anovy,
+- **Screen Time:** only if you use Blocks or set a screen time goal in the iPhone app. For a goal, iOS tells
+  Anovy each time the day's use of your iPhone passes another 15 minutes, but not in which apps,
+  and once, when you set it, about how much you used it in the last 7 days. For Blocks,
+  you pick apps in Apple's own list, and Anovy gets a code for each that doesn't say which one it is. Those
+  codes and your screen time stay on your iPhone, and your screen time is left out of its backups. The rest of a block goes to your Mac: its name, goal and hours, the websites you chose in Anovy,
   and how many apps you picked. None of it is sent to us or to anyone else.
 - **Your browsers and apps on the Mac:** only if you use Blocks in the Mac app. While a block is on, Anovy
   checks which app is in front, and the address of the page in front in each browser you allow it to
@@ -74,6 +90,27 @@ Feedback and those signups pass through our website, hosted by Cloudflare, and a
 for 30 days. We don't share them with anyone else or use them for advertising. To have yours deleted,
 email <anovyapp@gmail.com>.
 
+## If you share how you use Anovy
+
+When you set up the iPhone app, it asks once whether it may tell us which of its parts get used. Unless you
+say yes, nothing is sent. You can change your answer any time in Settings › About › Share Usage.
+
+If you say yes, we get:
+
+- that Anovy was opened, at most once a day
+- the first time you do each of these: finish setting up, pair a Mac, install Anovy on your Apple Watch, add a
+  habit, add a routine, log a workout, import workouts, add a block
+- with each of those, the time, your Anovy version and your main iOS version, such as iOS 26
+- a random number that Anovy makes up when you say yes, so we can tell two iPhones apart. It isn't connected
+  to your name, email address or Apple account, and it's deleted from your iPhone when you say no.
+
+That's the whole list. We never get your health data, what your habits, workouts or blocks are called, what you
+logged or when you did it again, and it isn't used for advertising. If you used Anovy before saying yes,
+what you did until then isn't sent.
+
+[PostHog](https://posthog.com/privacy) stores this for us in the EU. It sees your IP address when your iPhone
+connects to it, and is set not to keep it or to look up where you are.
+
 ## Visits to anovy.app
 
 Our website is anovy.app. Its older address, anovy.ai, leads there, and the same applies to it.
@@ -88,16 +125,22 @@ were on, and which site or link brought you there. We don't note your IP address
 says who you are, and there are no cookies. We use this to see how many people download Anovy and how
 they found it. The notes are stored with Cloudflare, which hosts the site.
 
-The Anovy apps have no accounts, ads or tracking. Apart from the update checks above, they don't report
-how you use them. If that changes, this policy will change first.
+We note the same when you open our link to the iPhone app, anovy.app/iphone, on your iPhone: the time, your country and
+region, and which link it was, such as the code in the Mac app. The Mac app itself doesn't know or tell us that you opened it.
+
+The Anovy apps have no accounts, ads or tracking. Apart from the update checks and what you choose to share,
+both described above, they don't report how you use them. If that changes, this policy will change first.
 
 ## Deleting your data
 
 - **On your Mac:** Settings › Unpair iPhone › Unpair and Delete Data.
-- **On your iPhone:** delete a habit or workout in Anovy, or delete the app. Your habits and workouts go
-  with it, apart from what's in your iPhone's backups.
+- **On your iPhone:** delete a habit, workout or goal in Anovy, or delete the app. They all go
+  with it, apart from what's in your iPhone's backups. Anovy on your Apple Watch goes with it too.
+- **What stays:** a note with the date and version you first used Anovy, in the Keychain of your iPhone or
+  Mac and in your iPhone's backups. It says that you had Anovy early on, and is never sent to us.
 
-Neither touches the data in Apple Health.
+Neither touches the data in Apple Health. Workouts that Anovy added there stay until you delete them in the
+Health app.
 
 ## Children
 
