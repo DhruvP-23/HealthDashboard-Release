@@ -92,24 +92,28 @@ email <anovyapp@gmail.com>.
 
 ## If you share how you use Anovy
 
-When you set up the iPhone app, it asks once whether it may tell us which of its parts get used. Unless you
-say yes, nothing is sent. You can change your answer any time in Settings › About › Share Usage.
+The iPhone app asks once, when you set it up, whether it may tell us which of its parts get used. The Mac app asks
+once too, above your dashboard. Each asks for itself. Unless you say yes, nothing is sent. You can change your answer
+any time in Settings › About › Share Usage.
 
 If you say yes, we get:
 
 - that Anovy was opened, at most once a day
-- the first time you do each of these: finish setting up, pair a Mac, install Anovy on your Apple Watch, add a
-  habit, add a routine, log a workout, import workouts, add a block
-- with each of those, the time, your Anovy version and your main iOS version, such as iOS 26
-- a random number that Anovy makes up when you say yes, so we can tell two iPhones apart. It isn't connected
-  to your name, email address or Apple account, and it's deleted from your iPhone when you say no.
+- from the iPhone, the first time you do each of these: finish setting up, pair a Mac, install Anovy on your Apple
+  Watch, add a habit, add a routine, log a workout, import workouts, add a block
+- from the Mac, the first time after your yes that you do each of these: pair an iPhone, get data from it, open a
+  chart, change your dashboard
+- with each of those, the time, whether it was the iPhone or the Mac app, your Anovy version and your main iOS or
+  macOS version, such as iOS 26
+- a random number that each app makes up when you say yes, so we can tell two devices apart. It isn't connected
+  to your name, email address or Apple account, or to the number of your other device, and it's deleted when you say no.
 
 That's the whole list. We never get your health data, what your habits, workouts or blocks are called, what you
 logged or when you did it again, and it isn't used for advertising. If you used Anovy before saying yes,
 what you did until then isn't sent.
 
-[PostHog](https://posthog.com/privacy) stores this for us in the EU. It sees your IP address when your iPhone
-connects to it, and is set not to keep it or to look up where you are.
+[PostHog](https://posthog.com/privacy) stores this for us in the United States. It sees your IP address when your iPhone
+or Mac connects to it, and is set not to keep it or to look up where you are.
 
 ## Visits to anovy.app
 
